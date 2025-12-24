@@ -1,0 +1,12 @@
+services:
+  povray:
+    image: jmaxwilson/povray
+    container_name: povray
+    volumes:
+      - ./data:/data
+      - ./src:/src
+    working_dir: /data
+    entrypoint: ["povray", "/src/waterblocks.pov", "+O/data/waterblocks.png"]
+
+
+
