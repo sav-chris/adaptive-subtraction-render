@@ -105,7 +105,7 @@ box
     -0.5, 0.5
     scale <10, 25, 5>
     rotate <110, 90, 0>
-    translate <25, 20, 17>
+    translate <10 + 5*sin(clock*2*pi), 15, 7>
     texture 
     {
         pigment { rgbt 1 }

@@ -1,12 +1,13 @@
 services:
   povray:
-    image: jmaxwilson/povray
+    build: .
     container_name: povray
     volumes:
       - ./data:/data
       - ./src:/src
     working_dir: /data
-    entrypoint: ["povray", "/src/waterblocks.pov", "+O/data/waterblocks.png"]
+    entrypoint: ["/bin/sh", "/src/run.sh"]
+
 
 
 
